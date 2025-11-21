@@ -2,6 +2,43 @@
 
 Esta página ajuda a resolver problemas comuns no Vacina Digital.
 
+## Fluxograma de Diagnóstico
+
+```mermaid
+flowchart TD
+    A[Problema Reportado] --> B{Tipo de Problema}
+    
+    B -->|Instalação| C[Verificar Python]
+    B -->|Execução| D[Verificar Arquivos]
+    B -->|Performance| E[Verificar Recursos]
+    B -->|Jurídico| F[Verificar Certificados]
+    
+    C --> G[Python 3.8+?]
+    G -->|Não| H[Atualizar Python]
+    G -->|Sim| I[Pip install correto?]
+    
+    D --> J[Arquivo existe?]
+    J -->|Não| K[Verificar caminho]
+    J -->|Sim| L[Formato suportado?]
+    
+    E --> M[GPU disponível?]
+    M -->|Não| N[Usar CPU]
+    M -->|Sim| O[Memória suficiente?]
+    
+    F --> P[Hashes válidos?]
+    P -->|Não| Q[Regenerar certificados]
+    P -->|Sim| R[Verificar timestamps]
+    
+    H --> S[Solução Aplicada]
+    I --> S
+    K --> S
+    L --> S
+    N --> S
+    O --> S
+    Q --> S
+    R --> S
+```
+
 ## Problemas de Instalação
 
 ### Erro: "ModuleNotFoundError"
