@@ -21,16 +21,35 @@ git lfs pull  # Baixar datasets
 
 ### Estrutura do Projeto
 
-```
-src/
-├── core/          # Lógica principal
-├── forensics/     # Módulos forenses
-├── models/        # Modelos de IA
-└── utils/         # Utilitários
-
-tests/             # Testes unitários
-docs/              # Documentação
-data/              # Datasets
+```mermaid
+graph TD
+    A[vacina_digital/] --> B[src/]
+    A --> C[tests/]
+    A --> D[scripts/]
+    A --> E[data/]
+    A --> F[docs/]
+    A --> G[results/]
+    A --> H[audit/]
+    
+    B --> I[core/]
+    B --> J[forensics/]
+    B --> K[models/]
+    B --> L[utils/]
+    
+    I --> M[vacina_digital.py]
+    I --> N[watermark_engine.py]
+    I --> O[adversarial_engine.py]
+    
+    J --> P[forensic_triggers.py]
+    J --> Q[forensic_certificates.py]
+    
+    D --> R[reproducibility/]
+    D --> S[validation/]
+    D --> T[demos/]
+    
+    E --> U[raw/]
+    E --> V[processed/]
+    E --> W[demo/]
 ```
 
 ## Fluxo de Desenvolvimento
