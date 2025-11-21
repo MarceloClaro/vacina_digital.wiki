@@ -2,7 +2,23 @@
 
 Bem-vindo! Agradecemos seu interesse em contribuir para o Vacina Digital.
 
-## Como Contribuir
+## Processo de Contribuição
+
+```mermaid
+flowchart LR
+    A[Fork Repo] --> B[Criar Branch]
+    B --> C[Desenvolver]
+    C --> D[Testar]
+    D --> E[Documentar]
+    E --> F[Pull Request]
+    F --> G[Code Review]
+    G --> H{Merge}
+    H -->|Aprovado| I[Deploy]
+    H -->|Rejeitado| J[Revisar]
+    J --> C
+```
+
+## Guia de Contribuição
 
 1. **Fork o repositório**
 2. **Clone seu fork**: `git clone https://github.com/SEU_USERNAME/vacina_digital.git`
