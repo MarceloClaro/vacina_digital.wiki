@@ -1,5 +1,15 @@
 # FAQ - Perguntas Frequentes
 
+## Visão Geral das Métricas
+
+```mermaid
+pie title Métricas de Performance
+    "Detecção" : 100
+    "Robustez" : 95
+    "Qualidade (PSNR)" : 49
+    "Compatibilidade" : 99
+```
+
 ## Geral
 
 **P: O que é o Vacina Digital?**
