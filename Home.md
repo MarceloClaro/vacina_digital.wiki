@@ -6,6 +6,25 @@ O **Vacina Digital** é uma solução inovadora de proteção de propriedade int
 
 Este wiki fornece documentação completa para usuários, desenvolvedores e colaboradores do projeto. Aqui você encontrará guias de instalação, uso, desenvolvimento e muito mais.
 
+## Arquitetura do Sistema
+
+```mermaid
+graph TD
+    A[Imagem Original] --> B[Camada 1: Watermarking DCT]
+    B --> C[Camada 2: Data Poisoning]
+    C --> D[Imagem Protegida]
+    
+    D --> E[Modelo IA Treinado]
+    E --> F[Query de Auditoria]
+    F --> G{Detecção}
+    
+    G -->|Não Vacinado| H[Predição Normal]
+    G -->|Vacinado| I[Predição Target 999]
+    
+    J[Certificado Digital] --> K[Logs Criptográficos]
+    K --> L[Cadeia de Custódia]
+```
+
 ## Navegação
 
 - [[Instalação|Installation]]
